@@ -34,7 +34,10 @@ We intend to study crime patterns in Seattle and see if there is a correlation b
 ### 2.0 Research Questions
 
 * What type of weather, if any, deters crime from happening?  
+** Does heavy precipitation deter crime from happening?
+** At what temperature does crime rise and fall?
 * Are certain types of crimes more likely to occur in particular weather patterns?
+** Are there higher rates of robberies on days with higher temperatures?
 
 
 ### 3.0 Possible Data Sets
