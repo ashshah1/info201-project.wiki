@@ -52,7 +52,7 @@ This data could be useful to a plethora of people from civilians who can use it 
 
 * The [data sets](datasets/Weather_Data.csv) that we will be using to study this are from the NOAA that outline precipitation, temperature, snowfall, and other weather conditions over a period of one year in Seattle. 15 attributes, thousands of observations. 
 
-* *_ insert words and other stuff_*
+* **insert words and other stuff**
   
 ##### Crime Data Sets  
 
@@ -75,11 +75,11 @@ Figure 2: Heat maps of Seattle demonstrating the crime rate on a particular day 
 
 ### 5.0 Technical Description of the Shiny Application
 
-*_ insert words and other stuff_*
+**insert words and other stuff**
 
 ### 6.0 Conclusion
 
-*_ insert words and other stuff_*
+**insert words and other stuff**
 
 ---
 
