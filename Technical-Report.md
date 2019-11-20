@@ -107,9 +107,11 @@ Weather Statistics per day at a certain location tags in the Seattle Area - [Dat
 
 |Variable Name | Description | Data Type | Measurement Type 
 |    :----:    |    :----:   |  :----:   |     :----:       
-| Incident_Number| A case report number | int | *nominal??*
+| Incident_Number| A case report number | int | ordinal
 |Offense_Type | A description of the type of crime committed, for example, burglary, assault, or homicide. | String | nominal
-
+| Latitude | Latitudinal location of the crime | double | ratio
+| Longitude | Longitudinal location of the crime | double | ratio
+| Date | Date of the occurrence of the crime | String | interval
 
 
 ### Appendix 2: Reflections
