@@ -16,7 +16,7 @@ Autumn 2019
 
 #### 1.1 Problem Situation
 
-We want to analyze the frequency of crime in big cities, as it relates to weather patterns at the time. Seattle has a high crime rate and as residents of the city, it is important that we understand its patterns. Additionally, we wanted to look at similar comparisons between crime and weather in other large metropolitan cities in the US, namely, Chicago, Boston, Austin, and Denver. All of these cities have a varied weather pattern, seeing all ranges of temperatures. This kind of data can also be helpful to law enforcement officials and others to predict crime rate fluctuations. Crime is directly correlated to safety and we need to understand one to ensure the other. 
+We want to analyze the frequency of crime in big cities, as it relates to weather patterns at the time. Seattle has a high crime rate and as residents of the city, it is important that we understand the patterns. Additionally, we wanted to look at similar comparisons between crime and weather in other large metropolitan cities in the US, namely, Chicago, Boston, Austin, and Denver. All of these cities have a varied weather pattern, seeing all ranges of temperatures. This kind of data can also be helpful to law enforcement officials and others to predict crime rate fluctuations. Crime is directly correlated to safety and we need to understand one to ensure the other. 
 
 #### 1.2 What is the Problem
 
