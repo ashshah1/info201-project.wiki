@@ -66,13 +66,12 @@ This data could be useful to a plethora of people from civilians who can use it 
 
 ![](https://scx2.b-cdn.net/gfx/news/2018/2-violentcrime.jpg) 
 
-- (Source: Harp) [1]
 
-Figure 1: Typical two-dimensional graph with two lines. One represents the crime rate over time, the other represents the weather for that particular day measured in temperature, precipitation, etc.
+Figure 1: Typical two-dimensional graph with two lines. One represents the crime rate over time, the other represents the weather for that particular day measured in temperature, precipitation, etc.(Source: Harp)
 
-https://ggwash.org/images/posts/200806-seattlewalkscore.png (Source: GGWASH) [2]
+![](https://ggwash.org/images/posts/200806-seattlewalkscore.png)
 
-Figure 2: Heat maps of Seattle demonstrating the crime rate on a particular day with a particular weather pattern. The heat map changes as new weather types are selected.
+Figure 2: Heat maps of Seattle demonstrating the crime rate on a particular day with a particular weather pattern. The heat map changes as new weather types are selected. (Source: GGWASH)
 
 
 ### 5.0 Technical Description of the Shiny Application
