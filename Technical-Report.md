@@ -100,7 +100,12 @@ Weather Statistics per day at a certain location tags in the Seattle Area - [Dat
 
 |Variable Name | Description | Data Type | Measurement Type 
 |    :----:    |    :----:   |  :----:   |     :----:       
-| lksf         | hrslrhgh    | slrhflh    | jrgsrhg
+| NAME | Name of the station or area of the city where the data points were measured| String | nominal
+| DATE | Date of measurement | String | interval
+| TMAX | Maximum Temperature on the given date in Fahrenheit | int | ratio
+|TMIN | Minimum Temperature on the given date in Fahrenheit | int | ratio
+| SNOW | Inches of snow on a particular day | double | ratio
+| PRCP | Inches of rain on a particular day | double | ratio
 
 
 ##### Crime Data Sets
