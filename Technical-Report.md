@@ -64,7 +64,9 @@ This data could be useful to a plethora of people from civilians who can use it 
 
 ### 4.0 Information Visualizations
 
-https://scx2.b-cdn.net/gfx/news/2018/2-violentcrime.jpg (Source: Harp) [1]
+![](https://scx2.b-cdn.net/gfx/news/2018/2-violentcrime.jpg) 
+
+- (Source: Harp) [1]
 
 Figure 1: Typical two-dimensional graph with two lines. One represents the crime rate over time, the other represents the weather for that particular day measured in temperature, precipitation, etc.
 
