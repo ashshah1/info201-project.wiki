@@ -103,7 +103,7 @@ Figure 2: Heat maps of Seattle demonstrating the crime rate on a particular day 
 
 ### 5.0 Technical Description of the Shiny Application
 
-**insert**
+Seen in our ‘data_handling.R’ file, we use the dplyr, tidyr, ggplot2, and leaflet packages to manipulate our data. The first major component of our code shows how the raw data of the weather .csv files are loaded into R and how we retrieve information from them. Because we wanted to analyze the crime rates during specific weather conditions, the initial function (weather_data) is able to retrieve certain dates of specific weather conditions and return them as a string. These dates are important, as we move into the second portion of our code. The second portion of our code returns a leaflet map (crimemap) that plots the types of crimes on a city map, plotting the latitude and longitude coordinates. The temp_plot function then combines the dates and the crime mappings into a plot that shows the crime and weather type over the course of a one year period. We can then use this information (and adjust the inputs) to compare the visualizations between different cities and the seasonal weather patterns. The last portion of our code shows how we aggregated the data for each data set, loaded the raw data via .csv files, and how we rewrote the new data frames to be consistent with each other (formatting the ‘Date’ column and renaming them to fit our mapping functions). 
 
 ### 6.0 Conclusion
 
