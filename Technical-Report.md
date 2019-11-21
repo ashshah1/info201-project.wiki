@@ -123,7 +123,16 @@ Like previously mentioned, this study is not comprehensive but opens up further 
 
 Crime Reports in Seattle per day - [Dataset](https://data.seattle.gov/Public-Safety/Crime-Data/4fs7-3vj5)
 
-Weather Statistics per day at certain location tags in the Seattle Area - [Dataset](datasets/Weather_Data.csv)
+Crime Reports in Boston - [Dataset](https://data.boston.gov/dataset/crime-incident-reports-august-2015-to-date-source-new-system/resource/12cb3883-56f5-47de-afa5-3b1cf61b257b)
+
+Crime Reports in Denver - [Dataset](https://www.denvergov.org/opendata/dataset/city-and-county-of-denver-crime)
+
+Crime Reports in Chicago - [Dataset](https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-present/ijzp-q8t2)
+
+Crime Reports in Austin - [Dataset](https://data.austintexas.gov/Public-Safety/Crime-Reports-2018/vmn9-3bvu)
+
+
+Weather Statistics Per Day - [Dataset](datasets/Weather_Data.csv)
 
 ### Appendix 1: Data Dictionary
 
@@ -159,9 +168,11 @@ So far in this project, I have learned that creating data visualizations with R 
 
 **Bradley**
 
+In this project I have been working on the shiny app and developing visualizations for the project. The hardest part is learning as I go, and developing new ways to visualize data. Shiny can be difficult to understand without prior knowledge, but it became more simple as I worked on it more and more. Going forward, I want to improve the look of the visualizations and make sure they are fully functional. Working within a team on a coding project is a new experience, but I am definitely ready for the challenge. We have worked well and divided up the work efficiently and I feel comfortable with how this project is going.
+
 **Ash**
 
-This project was challenging in its own way. Despite working in the same location, we ran into some merge conflicts and other technical difficulties along the way. This was frustrating since when I first started I imagined the coding or designing itself to be the hardest part but I had to confront and learn that everywhere from the individual parts to putting them all together is all part of this type of project. Additionally, this project forced me to think a little more creatively about how I solve problems since one single line of code affects more than just output to a console and has a larger impact on the overall project. 
+This project was challenging in its own way. Despite working in the same location, we ran into some merge conflicts and other technical difficulties along the way. This was frustrating since when I first started I imagined the coding or designing itself to be the hardest part but I had to confront and learn that everywhere from the individual parts to putting them all together is all part of this type of project. Additionally, this project forced me to think a little more creatively about how I solve problems since one single line of code affects more than just output to a console and has a larger impact on the overall project. I was working primarily on cleaning up the datasets to then use in the visualizations.
 
 Next time, I would start a little earlier to avoid last-minute rushes and maybe start by mapping out a plan as opposed to figuring it out as we go. Overall, this assignment did well in having us work a little more cohesively since each subsequent section only worked if the last part was functional and that comes from learning to work together. 
 
