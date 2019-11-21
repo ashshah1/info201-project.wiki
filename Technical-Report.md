@@ -107,7 +107,11 @@ Figure 2: Heat maps of Seattle demonstrating the crime rate on a particular day 
 
 ### 6.0 Conclusion
 
-**insert**
+Studying the impacts of weather on crime is an unimaginably broad scope that we had to narrow down greatly. This was our project’s biggest weakness. Narrowing scope is difficult and in doing so we lose the ability to generalize our learning to many parts of the country — but, it’s a start. On the other hand, the data sets for the cities that we did choose were very informative and contained a lot of the data that we needed to visualize not only timing but also location of various crimes. Another strength of our project was that we were able to make our data sets look similar enough to compare the visualizations from various cities to each other with minimal statistical disparity.
+
+Even at the midway point, this project has taught us a lot. We had to figure out how not only to collect data but to clean it up to have to function for our purposes. This ended up being one of the more challenging things because our data sets came from different sources so not only did we have to filter them, but also standardize them. This data had to then be aggregated for the next step of creating visualizations.
+
+Like previously mentioned, this study is not comprehensive but opens up further avenues for research. For example, this data set can now be expanded to different areas of the country, looking at smaller towns and country side where city layouts and densities are different. Additionally, one could look more carefully into specific days and see weather crime rates spike depending on time of day as well as weather which fluctuates throughout the day. 
 
 ---
 
