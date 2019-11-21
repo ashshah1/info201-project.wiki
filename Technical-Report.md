@@ -47,7 +47,7 @@ This data could be useful to a plethora of people from civilians who can use it 
 
 ### 3.0 Possible Data Sets
 
-##### Weather Data Sets  
+#### Weather Data Sets  
 
 * The [data sets](datasets/Weather_Data.csv) that we will be using to study this are from the NOAA that outline precipitation, maximum and minimum temperature, snowfall, and other weather conditions over a period of one year in Seattle. 15 attributes, thousands of observations. The data came prefiltered for the given year that we wanted to study but we had to further filter it to omit missing temperature observations or observations of suburbs and surroundings areas of cities that we didn't want to focus on. 
 
@@ -55,7 +55,7 @@ This data could be useful to a plethora of people from civilians who can use it 
 
 * **insert words and other stuff**
   
-##### Crime Data Sets  
+#### Crime Data Sets  
 
 * The second data sets that we will be using outline crime reports from five major cities: [Seattle](https://data.seattle.gov/Public-Safety/Crime-Data/4fs7-3vj5), [Boston](https://data.boston.gov/dataset/crime-incident-reports-august-2015-to-date-source-new-system/resource/12cb3883-56f5-47de-afa5-3b1cf61b257b), [Denver](https://www.denvergov.org/opendata/dataset/city-and-county-of-denver-crime), [Chicago](https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-present/ijzp-q8t2), and [Austin](https://data.austintexas.gov/Public-Safety/Crime-Reports-2018/vmn9-3bvu). 
 
