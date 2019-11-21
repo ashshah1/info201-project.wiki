@@ -151,11 +151,18 @@ Weather Statistics per day at certain location tags in the Seattle Area - [Datas
 
 ### Appendix 2: Reflections
 
-* Allessandra: So far in this project, I have learned that creating data visualizations with R is not as hard as I initially thought. The only part that has been the hardest part so far, has been the data aggregation and in R from the raw data sets that we originally downloaded. Once we learned how to push the data up to Github and once we renamed our columns to use the same variable names, it was much easier to work with data by writing the one function that all the data sets (crime) could be computed in. This project has stretched my identity, and I find myself identifying as a coder and innovator, whereas in other projects I have mostly been a leader or designer. This project has taught me what problem-solving processes developers and coders undergo in tackling an ambiguous problem to solve. In the future, I would love to explore more cities around the United States and to compare that by region and/or state. But, given the time constraint and our abilities, I am excited to see what our 5 data sets reveal. 
+**Allessandra** 
 
-* Bradley
+So far in this project, I have learned that creating data visualizations with R is not as hard as I initially thought. The only part that has been the hardest part so far, has been the data aggregation and in R from the raw data sets that we originally downloaded. Once we learned how to push the data up to Github and once we renamed our columns to use the same variable names, it was much easier to work with data by writing the one function that all the data sets (crime) could be computed in. This project has stretched my identity, and I find myself identifying as a coder and innovator, whereas in other projects I have mostly been a leader or designer. This project has taught me what problem-solving processes developers and coders undergo in tackling an ambiguous problem to solve. In the future, I would love to explore more cities around the United States and to compare that by region and/or state. But, given the time constraint and our abilities, I am excited to see what our 5 data sets reveal. 
 
-* Ash
+**Bradley**
+
+**Ash**
+
+This project was challenging in its own way. Despite working in the same location, we ran into some merge conflicts and other technical difficulties along the way. This was frustrating since when I first started I imagined the coding or designing itself to be the hardest part but I had to confront and learn that everywhere from the individual parts to putting them all together is all part of this type of project. Additionally, this project forced me to think a little more creatively about how I solve problems since one single line of code affects more than just output to a console and has a larger impact on the overall project. 
+
+Next time, I would start a little earlier to avoid last minute rushes and maybe start by mapping out a plan as opposed to figuring it out as we go. Overall, this assignment did well in having us work a little more cohesively since each subsequent section only worked if the last part was functional and that comes from learning to work together. 
+
 
 ### Appendix 3: Use of Envisioning Cards
 * For this project, we have employed the use of the following cards: **Non-Targeted Use, Consider Children, Choose Desired Values,** and **Indirect Stakeholders**. We used these cards to think about which columns we wanted to analyze and how they were the most relevant information to include in our project. Using the cards helped us determine the goal of our project (what information we wanted to provide) and it also helped us reflect on how the information could be skewed negatively. We made sure to include only information that was necessary and information that was the most informative in the context of our problem statement(s). The use of envisioning cards also helped our group understand why our data sets were constructed with the data they represented and which information was omitted.  
