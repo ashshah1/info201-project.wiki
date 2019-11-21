@@ -53,7 +53,6 @@ This data could be useful to a plethora of people from civilians who can use it 
 
 * Strengths/Weaknesses : The NOAA data sets were strong in that all five cities came from the same source and therefore were easily comparable since they had the same variables and points and units of measurement. There was a lot of redundant or missing data that had to be cut out and information was limited to particular stations where the weather is measured from and doesn't always represent the city as a whole. 
   
-
 #### Crime Data Sets  
 
 * The second data sets that we will be using outline crime reports from five major cities: [Seattle](https://data.seattle.gov/Public-Safety/Crime-Data/4fs7-3vj5), [Boston](https://data.boston.gov/dataset/crime-incident-reports-august-2015-to-date-source-new-system/resource/12cb3883-56f5-47de-afa5-3b1cf61b257b), [Denver](https://www.denvergov.org/opendata/dataset/city-and-county-of-denver-crime), [Chicago](https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-present/ijzp-q8t2), and [Austin](https://data.austintexas.gov/Public-Safety/Crime-Reports-2018/vmn9-3bvu). 
@@ -104,11 +103,11 @@ Figure 2: Heat maps of Seattle demonstrating the crime rate on a particular day 
 
 ### 5.0 Technical Description of the Shiny Application
 
-**insert words and other stuff**
+**insert**
 
 ### 6.0 Conclusion
 
-**insert words and other stuff**
+**insert**
 
 ---
 
