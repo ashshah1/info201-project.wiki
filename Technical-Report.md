@@ -135,6 +135,7 @@ Weather Statistics per day at certain location tags in the Seattle Area - [Datas
 |TMIN | Minimum Temperature on the given date in Fahrenheit | int | ratio
 | SNOW | Inches of snow on a particular day | double | ratio
 | PRCP | Inches of rain on a particular day | double | ratio
+| AWND | Measures the wind speed on a particular day | double | ratio
 
 
 ##### Crime Data Sets
@@ -150,5 +151,11 @@ Weather Statistics per day at certain location tags in the Seattle Area - [Datas
 
 ### Appendix 2: Reflections
 
+* Allessandra
+
+* Bradley
+
+* Ash
 
 ### Appendix 3: Use of Envisioning Cards
+
