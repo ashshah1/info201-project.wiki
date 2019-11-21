@@ -30,7 +30,7 @@ Crime rate is not a constant, straight line. Just like most phenomena, crime flu
 
 We intend to study crime patterns in Seattle and see if there is a correlation between crime statistics and weather patterns. Both crime and weather are broad, umbrella terms encompassing a large array of items, we want to narrow down on these and focus on specific crimes and their frequencies in harsher weather conditions, such as storms and heavy snowfall, as opposed to their rates during other seasons.
 
-We did this by obtaining weather and crime datasets for the five cities we chose. We then filtered them to only include the data from January 1st 2018 to December 31st 2018. We standardized all the data sets to contain the same five variables: type of offense, date, latitude, longitude, and incident number.
+We did this by obtaining weather and crime datasets for the five cities we chose. We then filtered them to only include the data from January 1st, 2018 to December 31st, 2018. We standardized all the data sets to contain the same five variables: type of offense, date, latitude, longitude, and incident number.
 
 Our first set of visualizations contains maps of the five cities in question. The user can then select the weather or max temperature and the system will choose a day that matches that description and display the crime distribution on that day. 
 
@@ -159,7 +159,7 @@ So far in this project, I have learned that creating data visualizations with R 
 
 This project was challenging in its own way. Despite working in the same location, we ran into some merge conflicts and other technical difficulties along the way. This was frustrating since when I first started I imagined the coding or designing itself to be the hardest part but I had to confront and learn that everywhere from the individual parts to putting them all together is all part of this type of project. Additionally, this project forced me to think a little more creatively about how I solve problems since one single line of code affects more than just output to a console and has a larger impact on the overall project. 
 
-Next time, I would start a little earlier to avoid last minute rushes and maybe start by mapping out a plan as opposed to figuring it out as we go. Overall, this assignment did well in having us work a little more cohesively since each subsequent section only worked if the last part was functional and that comes from learning to work together. 
+Next time, I would start a little earlier to avoid last-minute rushes and maybe start by mapping out a plan as opposed to figuring it out as we go. Overall, this assignment did well in having us work a little more cohesively since each subsequent section only worked if the last part was functional and that comes from learning to work together. 
 
 
 ### Appendix 3: Use of Envisioning Cards
