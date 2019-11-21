@@ -49,7 +49,9 @@ This data could be useful to a plethora of people from civilians who can use it 
 
 ##### Weather Data Sets  
 
-* The [data sets](datasets/Weather_Data.csv) that we will be using to study this are from the NOAA that outline precipitation, temperature, snowfall, and other weather conditions over a period of one year in Seattle. 15 attributes, thousands of observations. 
+* The [data sets](datasets/Weather_Data.csv) that we will be using to study this are from the NOAA that outline precipitation, maximum and minimum temperature, snowfall, and other weather conditions over a period of one year in Seattle. 15 attributes, thousands of observations. The data came prefiltered for the given year that we wanted to study but we had to further filter it to omit missing temperature observations or observations of suburbs and surroundings areas of cities that we didn't want to focus on. 
+
+* Strengths/Weakness : The NOAA data sets were strong in that all five cities came from the same source and therefore were easily comparable since they had the same variables and points and units of measurement. There was a lot of redundant or missing data that had to be cut out and information was limited to particular stations where the weather is measured from and doesn't always represent the city as a whole. 
 
 * **insert words and other stuff**
   
