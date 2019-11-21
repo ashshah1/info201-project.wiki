@@ -151,7 +151,7 @@ Weather Statistics per day at certain location tags in the Seattle Area - [Datas
 
 ### Appendix 2: Reflections
 
-* Allessandra
+* Allessandra: So far in this project, I have learned that creating data visualizations with R is not as hard as I initially thought. The only part that has been the hardest part so far, has been the data aggregation and in R from the raw data sets that we originally downloaded. Once we learned how to push the data up to Github and once we renamed our columns to use the same variable names, it was much easier to work with data by writing the one function that all the data sets (crime) could be computed in. This project has stretched my identity, and I find myself identifying as a coder and innovator, whereas in other projects I have mostly been a leader or designer. This project has taught me what problem-solving processes developers and coders undergo in tackling an ambiguous problem to solve. In the future, I would love to explore more cities around the United States and to compare that by region and/or state. But, given the time constraint and our abilities, I am excited to see what our 5 data sets reveal. 
 
 * Bradley
 
