@@ -158,4 +158,4 @@ Weather Statistics per day at certain location tags in the Seattle Area - [Datas
 * Ash
 
 ### Appendix 3: Use of Envisioning Cards
-
+* For this project, we have employed the use of the following cards: **Non-Targeted Use, Consider Children, Choose Desired Values,** and **Indirect Stakeholders**. We used these cards to think about which columns we wanted to analyze and how they were the most relevant information to include in our project. Using the cards helped us determine the goal of our project (what information we wanted to provide) and it also helped us reflect on how the information could be skewed negatively. We made sure to include only information that was necessary and information that was the most informative in the context of our problem statement(s). 
