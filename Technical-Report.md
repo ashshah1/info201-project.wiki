@@ -28,9 +28,9 @@ Crime rate is not a constant, straight line. Just like most phenomena, crime flu
 
 #### 1.4 How will it be addressed?
 
-We intend to study crime patterns in Seattle and see if there is a correlation between crime statistics and weather patterns. Both crime and weather are broad, umbrella terms encompassing a large array of items, we want to narrow down on these and focus on specific crimes and their frequencies in harsher weather conditions, such as storms and heavy snowfall, as opposed to their rates during other seasons.
+We intend to study crime patterns in large cities and see if there is a correlation between crime statistics and weather patterns. Both crime and weather are broad, umbrella terms encompassing a large array of items, we want to narrow down on these and focus on specific crimes and their frequencies in harsher weather conditions, such as storms and heavy snowfall, as opposed to their rates during other seasons.
 
-We did this by obtaining weather and crime datasets for the five cities we chose. We then filtered them to only include the data from January 1st, 2018 to December 31st, 2018. We standardized all the data sets to contain the same five variables: type of offense, date, latitude, longitude, and incident number.
+We did this by obtaining weather and crime datasets for the four cities we chose. We then filtered them to only include the data from January 1st, 2018 to December 31st, 2018. We standardized all the data sets to contain the same five variables: type of offense, date, latitude, longitude, and incident number.
 
 Our first set of visualizations contains maps of the five cities in question. The user can then select the weather or max temperature and the system will choose a day that matches that description and display the crime distribution on that day. 
 
@@ -56,11 +56,6 @@ This data could be useful to a plethora of people from civilians who can use it 
 #### Crime Data Sets  
 
 * The second data sets that we will be using outline crime reports from five major cities: [Seattle](https://data.seattle.gov/Public-Safety/Crime-Data/4fs7-3vj5), [Boston](https://data.boston.gov/dataset/crime-incident-reports-august-2015-to-date-source-new-system/resource/12cb3883-56f5-47de-afa5-3b1cf61b257b), [Denver](https://www.denvergov.org/opendata/dataset/city-and-county-of-denver-crime), [Chicago](https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-present/ijzp-q8t2), and [Austin](https://data.austintexas.gov/Public-Safety/Crime-Reports-2018/vmn9-3bvu). 
-
-##### Seattle's Data 
-* The second data set that we will be using is from the Seattle Police Department (published on the City of Seattle’s data portal) that documents the crimes reported within the city. We will use the data collected over one year. The data set was created to inform the public and to display the crime statistics that are happening within the Seattle area. The data set includes variables that list the report number, type of crime, the time it occurred, reported time and the area in which the crime occurred. The reports do not mention anything about race or age of the suspect or the person filing the report.
-
-* Strengths/Weaknesses: This dataset had most of the data we were hoping to collect, except for the latitude and longitude columns that were included in all the other data sets. This data set did have a neighborhood column, but it didn’t specify where exactly in the city these crimes occurred. The Seattle government’s website to our knowledge had not disclosed why they didn’t record these points in the data set, but it could be for safety and precautionary measures-- which, if that may be the case, is a different perspective than other cities we are analyzing. The envisioning card that directs the lack of a specific location is the ‘Non-Targeted Use’ card. The card discusses how systems might fall into the wrong hands, and that data could be used to target specific areas of crime, such as neighborhoods or buildings. 
 
 ##### Boston's Data
 * The crime data set we collected for this city is from the Boston Police Department (BPD). The data comes directly from them and dates from 2015 to 2019. It was created to inform the public about the type of crime that occurs in the city and it serves as a log to track the city’s health and wellness as a community. As safety and crime are linked, individuals can use that data to learn and explore things as we please. The variables (columns) listed in each observation were the incident number, the location, date, time, occurrence, street, coordinates, type of offense and shooting deaths. Similar to the Seattle data set, race, age, and the type of individual who reported this crime was not added to the report statistics.
@@ -91,12 +86,7 @@ This data could be useful to a plethora of people from civilians who can use it 
 
 ### 4.0 Information Visualizations
 
-![](https://scx2.b-cdn.net/gfx/news/2018/2-violentcrime.jpg) 
-
-
 Figure 1: Typical two-dimensional graph with two lines. One represents the crime rate over time, the other represents the weather for that particular day measured in temperature, precipitation, etc.(Source: Harp)
-
-![](https://ggwash.org/images/posts/200806-seattlewalkscore.png)
 
 Figure 2: Heat maps of Seattle demonstrating the crime rate on a particular day with a particular weather pattern. The heat map changes as new weather types are selected. (Source: GGWASH)
 
@@ -120,8 +110,6 @@ Like previously mentioned, this study is not comprehensive but opens up further 
 [1] Ryan D. Harp et al, The Influence of Interannual Climate Variability on Regional Violent Crime Rates in the United States, GeoHealth (2018). https://phys.org/news/2018-11-violent-crime-warmer-winters.html.
 
 [2] Alpert, David. “WalkScore Heat Maps.” Greater Greater Washington, 13 June 2008, https://ggwash.org/view/498/walkscore-heat-maps.
-
-Crime Reports in Seattle per day - [Dataset](https://data.seattle.gov/Public-Safety/Crime-Data/4fs7-3vj5)
 
 Crime Reports in Boston - [Dataset](https://data.boston.gov/dataset/crime-incident-reports-august-2015-to-date-source-new-system/resource/12cb3883-56f5-47de-afa5-3b1cf61b257b)
 
@@ -147,7 +135,6 @@ Weather Statistics Per Day - [Dataset](datasets/Weather_Data.csv)
 | SNOW | Inches of snow on a particular day | double | ratio
 | PRCP | Inches of rain on a particular day | double | ratio
 | AWND | Measures the wind speed on a particular day | double | ratio
-
 
 ##### Crime Data Sets
 
